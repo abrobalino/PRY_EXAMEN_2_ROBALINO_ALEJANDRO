@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>PRY_EXAMEN_2_ROBALINO_ALEJANDRO</title>
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+
+</head>
+<body>
+  <div class="container my-4">
+    <div class="card">
+      <div class="card-header">
+        Lista de Tareas
+      </div>
+      <div class="card-body">
+        <div class="table-responsive">
+          <table class="table table-striped" id="tabla_tareas">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Tarea</th>
+                <th>Estado</th>
+              </tr>
+            </thead>
+            <tbody id="tbody_tareas">
+            </tbody>
+          </table>
+        </div>
+
+        <button class="btn btn-primary my-2" id="btn_contar">
+          Contar tareas
+        </button>
+
+        <p id="resumen_tareas" class="mt-2 fw-bold">
+          Tareas completadas: 0 , Tareas pendientes: 0
+        </p>
+      </div>
+    </div>
+  </div>
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+    <script src="./public/js/examen.js"></script>
+</body>
+</html>
